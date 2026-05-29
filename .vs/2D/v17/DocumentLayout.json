@@ -1,0 +1,166 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity prj\\2D\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|D:\\Unity prj\\2D\\assets\\sqrpts\\sq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|solutionrelative:assets\\sqrpts\\sq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|d:\\unity prj\\2d\\assets\\sqrpts\\scoremang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|solutionrelative:assets\\sqrpts\\scoremang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|D:\\Unity prj\\2D\\assets\\sqrpts\\display score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|solutionrelative:assets\\sqrpts\\display score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|D:\\Unity prj\\2D\\assets\\sqrpts\\button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|solutionrelative:assets\\sqrpts\\button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|D:\\Unity prj\\2D\\assets\\sqrpts\\watercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|solutionrelative:assets\\sqrpts\\watercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|D:\\Unity prj\\2D\\assets\\sqrpts\\wood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|solutionrelative:assets\\sqrpts\\wood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|D:\\Unity prj\\2D\\assets\\sqrpts\\respawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|solutionrelative:assets\\sqrpts\\respawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|D:\\Unity prj\\2D\\assets\\sqrpts\\object dstroyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|solutionrelative:assets\\sqrpts\\object dstroyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|D:\\Unity prj\\2D\\assets\\sqrpts\\came.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29E1FEC6-0BB6-1717-41C4-394F700D0309}|Assembly-CSharp.csproj|solutionrelative:assets\\sqrpts\\came.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Display score.cs",
+              "DocumentMoniker": "D:\\Unity prj\\2D\\Assets\\sqrpts\\Display score.cs",
+              "RelativeDocumentMoniker": "Assets\\sqrpts\\Display score.cs",
+              "ToolTip": "D:\\Unity prj\\2D\\Assets\\sqrpts\\Display score.cs",
+              "RelativeToolTip": "Assets\\sqrpts\\Display score.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T21:14:06.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "button.cs",
+              "DocumentMoniker": "D:\\Unity prj\\2D\\Assets\\sqrpts\\button.cs",
+              "RelativeDocumentMoniker": "Assets\\sqrpts\\button.cs",
+              "ToolTip": "D:\\Unity prj\\2D\\Assets\\sqrpts\\button.cs",
+              "RelativeToolTip": "Assets\\sqrpts\\button.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-24T20:23:24.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Watercontrol.cs",
+              "DocumentMoniker": "D:\\Unity prj\\2D\\Assets\\sqrpts\\Watercontrol.cs",
+              "RelativeDocumentMoniker": "Assets\\sqrpts\\Watercontrol.cs",
+              "ToolTip": "D:\\Unity prj\\2D\\Assets\\sqrpts\\Watercontrol.cs",
+              "RelativeToolTip": "Assets\\sqrpts\\Watercontrol.cs",
+              "ViewState": "AQIAAEUAAAAAAAAAAAAAAFoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T13:49:52.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Wood.cs",
+              "DocumentMoniker": "D:\\Unity prj\\2D\\Assets\\sqrpts\\Wood.cs",
+              "RelativeDocumentMoniker": "Assets\\sqrpts\\Wood.cs",
+              "ToolTip": "D:\\Unity prj\\2D\\Assets\\sqrpts\\Wood.cs",
+              "RelativeToolTip": "Assets\\sqrpts\\Wood.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T15:07:15.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Scoremang.cs",
+              "DocumentMoniker": "D:\\Unity prj\\2D\\Assets\\sqrpts\\Scoremang.cs",
+              "RelativeDocumentMoniker": "Assets\\sqrpts\\Scoremang.cs",
+              "ToolTip": "D:\\Unity prj\\2D\\Assets\\sqrpts\\Scoremang.cs",
+              "RelativeToolTip": "Assets\\sqrpts\\Scoremang.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T14:51:39.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "object dstroyer.cs",
+              "DocumentMoniker": "D:\\Unity prj\\2D\\Assets\\sqrpts\\object dstroyer.cs",
+              "RelativeDocumentMoniker": "Assets\\sqrpts\\object dstroyer.cs",
+              "ToolTip": "D:\\Unity prj\\2D\\Assets\\sqrpts\\object dstroyer.cs",
+              "RelativeToolTip": "Assets\\sqrpts\\object dstroyer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T19:26:30.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "came.cs",
+              "DocumentMoniker": "D:\\Unity prj\\2D\\Assets\\sqrpts\\came.cs",
+              "RelativeDocumentMoniker": "Assets\\sqrpts\\came.cs",
+              "ToolTip": "D:\\Unity prj\\2D\\Assets\\sqrpts\\came.cs",
+              "RelativeToolTip": "Assets\\sqrpts\\came.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAkwB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T19:01:08.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Respawn.cs",
+              "DocumentMoniker": "D:\\Unity prj\\2D\\Assets\\sqrpts\\Respawn.cs",
+              "RelativeDocumentMoniker": "Assets\\sqrpts\\Respawn.cs",
+              "ToolTip": "D:\\Unity prj\\2D\\Assets\\sqrpts\\Respawn.cs",
+              "RelativeToolTip": "Assets\\sqrpts\\Respawn.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAQwDcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T18:50:55.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "sq.cs",
+              "DocumentMoniker": "D:\\Unity prj\\2D\\Assets\\sqrpts\\sq.cs",
+              "RelativeDocumentMoniker": "Assets\\sqrpts\\sq.cs",
+              "ToolTip": "D:\\Unity prj\\2D\\Assets\\sqrpts\\sq.cs",
+              "RelativeToolTip": "Assets\\sqrpts\\sq.cs",
+              "ViewState": "AQIAAI8AAAAAAAAAAAAswK0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T18:42:12.97Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
